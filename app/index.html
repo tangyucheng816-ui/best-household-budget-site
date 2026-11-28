@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — the household budget</title>
+<meta name="description" content="HomeLedger is a working household budget site: income, spending, budgets, savings goals and bills for one family, with every figure computed from its transactions.">
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="store.js"></script>
+<script defer src="charts.js"></script>
+<script defer src="views.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#/"><span class="brand-mark">H</span> HomeLedger</a>
+    <nav aria-label="Sections">
+      <a href="#/">Overview</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/bills">Bills</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p><b>HomeLedger</b> is a working budget site for one household — the Rivera family, two adults and two children. Every figure on every page is computed from the household's own transactions, and anything you add, change or mark paid is saved in your browser (localStorage) and reflected everywhere at once. Nothing leaves your device.</p>
+    <p><button type="button" data-action="reset-demo">Reset the demo data</button> <span class="muted">Restores the Rivera family's original figures.</span></p>
+  </div>
+</footer>
+</body>
+</html>
